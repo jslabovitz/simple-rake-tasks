@@ -5,7 +5,7 @@ Gem::Specification.new do |s|
   s.author        = 'John Labovitz'
   s.email         = 'johnl@johnlabovitz.com'
   s.description   = %q{
-    A set of simple Rake tasks.
+    A set of simple Rake tasks: build, install, release, test, clean, clobber.
   }.strip
   s.license       = 'MIT'
   s.homepage      = 'http://github.com/jslabovitz/simple-rake-tasks'
